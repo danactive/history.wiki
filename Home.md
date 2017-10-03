@@ -1,1 +1,1 @@
-Welcome to the history wiki!
+This project followed these [best practices](../Project-best-practices)
