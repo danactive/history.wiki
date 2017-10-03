@@ -1,6 +1,11 @@
-To showcase my 
+To showcase code choices for employers and students I have documented some recent highlights:
 
-## Dropbox sample code
+## React.js sample code
+
+1. [Component lifecycle methods](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/exploreVideo/components/searchBar.jsx#L34)
+    * UI allows the sort order to be changed causing React components to update
+
+## ES2017 sample code
 
 1. [Flat promise chain](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/album/lib/index.js#L34)
     * Avoid deep nesting anti-pattern
@@ -10,3 +15,4 @@ To showcase my
     * Avoid revealing secrets in public repository
 1. [Async and many promises](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/album/lib/dropbox.js#L44)
     * Avoid blocking code
+
