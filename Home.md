@@ -1,1 +1,1 @@
-This project followed these [best practices](../Project-best-practices)
+This project followed these [best practices](https://github.com/danactive/history/wiki/Project-best-practices)
