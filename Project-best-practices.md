@@ -1,9 +1,11 @@
-# Dropbox sample
+# Project best practices
+## Dropbox sample code
 
 1. [Flat promise chain](https://github.com/danactive/history/blob/master/plugins/album/lib/index.js#L34)
-  * Avoid deep nesting anti-pattern
+    * Avoid deep nesting anti-pattern
 1. [Curried function](https://github.com/danactive/history/blob/master/plugins/album/lib/index.js#L22)
-  * Avoid too many arguments
+    * Avoid too many arguments
 1. [Environment variables](https://github.com/danactive/history/blob/master/plugins/album/lib/index.js#L14)
-  * Avoid secrets in public repository
+    * Avoid revealing secrets in public repository
 1. [Async and many promises](https://github.com/danactive/history/blob/master/plugins/album/lib/dropbox.js#L44)
+    * Avoid blocking code
