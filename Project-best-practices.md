@@ -24,3 +24,8 @@ To showcase code choices for employers and students I have documented some recen
     * Avoid breaking existing behaviour
 1. Follow best practices with CI services such as [Code Climate and Better Code badges](https://github.com/danactive/history/blob/master/README.md#project-status)
     * Avoid committing buggy code
+
+## CSS3
+
+1. [CSS Grid to structure columns](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/exploreVideo/public/style.css#L1)
+    * Avoid CSS hacks using flex box or floats
