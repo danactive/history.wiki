@@ -1,3 +1,5 @@
+This project originallay started 12 years ago as a PHP UI and back-end. Over the year I have transitioned the business logic to Node.js with Express and now on to hapi.js web application frameworks. There is still legacy code so this is a living example of how to add new features while avoiding a complete re-write due to my architectural choices to use small REST components and now the UI is being refactored to use React.js.
+
 To showcase code choices for employers and students I have documented some recent highlights:
 
 ## React.js sample code
