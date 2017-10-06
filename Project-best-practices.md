@@ -18,6 +18,9 @@ To showcase code choices for employers and students I have documented some recen
 1. [Async and many promises](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/album/lib/dropbox.js#L44)
     * Avoid blocking code
 
+1. [Dependency injection](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/album/lib/dropbox.js#L39)
+    * Avoid hardcoded constants
+
 ## CI
 
 1. Unit tests for ES2017 and React.js run for every commit and pull request [Linux and Windows CI badges](https://github.com/danactive/history/blob/master/README.md#project-status)
