@@ -1,4 +1,4 @@
-This project is an ongoing hobby for over 12 years. Over the years I transitioned the business logic to hapi.js (previously PHP then Node.js with Express) web application frameworks. This is a living example of how to add new features to legacy code while avoiding a complete re-write due to my architectural choices to use small REST components and now the UI is being refactored to use React.js latest.
+This project is an ongoing hobby for over 12 years. I transitioned the business logic to hapi.js (previously PHP then Node.js with Express) web application frameworks. This is a living example of how to add new features to legacy code while avoiding a complete re-write due to my architectural choices to use small REST components and now the UI is being refactored to use React.js latest.
 
 To showcase code choices for employers and students I have documented some recent highlights:
 
