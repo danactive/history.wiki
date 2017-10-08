@@ -1,8 +1,8 @@
-This project originallay started 12 years ago as a PHP UI and back-end. Over the year I have transitioned the business logic to Node.js with Express and now on to hapi.js web application frameworks. There is still legacy code so this is a living example of how to add new features while avoiding a complete re-write due to my architectural choices to use small REST components and now the UI is being refactored to use React.js.
+This project is an ongoing hobby for over 12 years. Over the years I transitioned the business logic to hapi.js (previously PHP then Node.js with Express) web application frameworks. This is a living example of how to add new features to legacy code while avoiding a complete re-write due to my architectural choices to use small REST components and now the UI is being refactored to use React.js latest.
 
 To showcase code choices for employers and students I have documented some recent highlights:
 
-## React.js sample code
+## React.js v16 sample code
 
 1. [Component lifecycle methods](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/exploreVideo/components/searchBar.jsx#L34)
     * UI allows the sort order to be changed causing React components to update
