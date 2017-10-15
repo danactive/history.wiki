@@ -7,6 +7,10 @@ To showcase code choices for employers and students I have documented some recen
 1. [Component lifecycle methods](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/exploreVideo/components/searchBar.jsx#L34)
     * UI allows the sort order to be changed causing React components to update
 
+## Node.js v8
+1. [Promisify core modules](https://github.com/danactive/history/blob/56e090e2dca2612c61ba5ba0adb5a0163b45adeb/plugins/exists/lib/exists.js#L6)
+    * Avoid callbacks
+
 ## ES2017 sample code
 1. [Async and many promises](https://github.com/danactive/history/blob/df45409149868a29c7208988416d648b84269dbd/plugins/album/lib/dropbox.js#L44)
     * Avoid blocking code
